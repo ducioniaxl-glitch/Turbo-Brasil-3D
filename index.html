@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Turbo Brasil 3D</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud" class="hidden">
+  <div id="pos"></div><div id="lap"></div><div id="time"></div>
+  <div id="speed"><b id="kmh">0</b> km/h</div>
+  <canvas id="map" width="170" height="170"></canvas>
+  <div id="count"></div><div id="msg"></div>
+</div>
+<div id="menu"></div>
+<div id="result" class="hidden"></div>
+<div id="touch" class="hidden"></div>
+<script src="js/three.min.js"></script>
+<script src="js/cars.js"></script>
+<script src="js/tracks.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
